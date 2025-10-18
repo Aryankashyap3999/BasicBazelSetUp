@@ -10,10 +10,20 @@ repositories {
 }
 
 dependencies {
+    implementation("com.squareup.okhttp3:okhttp:5.2.1")
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
+
+jar {
+    manifest {
+        attributes(
+                'Main-Class': 'org.example.Main'
+        )
+    }
+}
+
 
 test {
     useJUnitPlatform()
