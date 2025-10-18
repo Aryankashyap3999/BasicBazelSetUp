@@ -29,6 +29,6 @@ Above command is to build your project
 Above command can build new jar file in `build/libs` folder
 
 ```commandline
-    java -jar build/libs/filename.ar
+    java -jar build/libs/filename.jar
 ```
 Above code can execute your code
